@@ -1,0 +1,1820 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>360° WAIST WRAP – WaistMafia</title>
+    <meta
+      name="description"
+      content="The Original 360° Waist Wrap. Super Stay Technology, Cellulite Smoothing, Tummy-Tuck Effect, Booty-Lifting. Made in America."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Hotjar Tracking Code -->
+    <script>
+      (function (h, o, t, j, a, r) {
+        h.hj =
+          h.hj ||
+          function () {
+            (h.hj.q = h.hj.q || []).push(arguments);
+          };
+        h._hjSettings = { hjid: 0, hjsv: 6 };
+        a = o.getElementsByTagName("head")[0];
+        r = o.createElement("script");
+        r.async = 1;
+        r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;
+        a.appendChild(r);
+      })(window, document, "https://static.hotjar.com/c/hotjar-", ".js?sv=");
+    </script>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family:
+          "Inter",
+          -apple-system,
+          BlinkMacSystemFont,
+          sans-serif;
+        background: #fff;
+        color: #1a1a1a;
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+
+      /* Announcement Bar */
+      .announcement-bar {
+        background: #d4ff00;
+        color: #000;
+        text-align: center;
+        padding: 12px 20px;
+        font-weight: 700;
+        font-size: 14px;
+        letter-spacing: 0.5px;
+      }
+
+      /* Header */
+      .header {
+        background: #1a1a1a;
+        padding: 16px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+
+      .nav-left {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+
+      .nav-link {
+        color: #fff;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 500;
+        transition: opacity 0.2s;
+      }
+
+      .nav-link:hover {
+        opacity: 0.8;
+      }
+
+      .nav-link.buy-now {
+        background: #d4ff00;
+        color: #000;
+        padding: 10px 20px;
+        border-radius: 4px;
+        font-weight: 700;
+      }
+
+      .logo {
+        font-size: 28px;
+        font-weight: 900;
+        color: #fff;
+        text-decoration: none;
+        letter-spacing: -1px;
+      }
+
+      .logo span {
+        color: #d4ff00;
+      }
+
+      .nav-right {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+
+      .nav-icon {
+        color: #fff;
+        font-size: 20px;
+        cursor: pointer;
+      }
+
+      /* Hero Section */
+      .hero {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        padding: 40px;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .hero-gallery {
+        position: relative;
+      }
+
+      .hero-main-image {
+        width: 100%;
+        border-radius: 8px;
+        aspect-ratio: 4/5;
+        object-fit: cover;
+      }
+
+      .hero-thumbnails {
+        display: flex;
+        gap: 12px;
+        margin-top: 16px;
+        overflow-x: auto;
+      }
+
+      .hero-thumbnail {
+        width: 80px;
+        height: 80px;
+        border-radius: 8px;
+        object-fit: cover;
+        cursor: pointer;
+        border: 2px solid transparent;
+        transition: border-color 0.2s;
+      }
+
+      .hero-thumbnail:hover,
+      .hero-thumbnail.active {
+        border-color: #d4ff00;
+      }
+
+      .hero-content {
+        padding: 20px 0;
+      }
+
+      .hero-title {
+        font-size: 42px;
+        font-weight: 900;
+        margin-bottom: 12px;
+        letter-spacing: -1px;
+      }
+
+      .hero-rating {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 16px;
+      }
+
+      .stars {
+        color: #ffc107;
+        font-size: 18px;
+      }
+
+      .review-count {
+        color: #666;
+        font-size: 14px;
+      }
+
+      .hero-quote {
+        font-style: italic;
+        color: #666;
+        margin-bottom: 20px;
+        font-size: 15px;
+      }
+
+      .hero-price {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 24px;
+      }
+
+      .current-price {
+        font-size: 32px;
+        font-weight: 900;
+      }
+
+      .original-price {
+        font-size: 20px;
+        color: #999;
+        text-decoration: line-through;
+      }
+
+      .today-badge {
+        background: #1a1a1a;
+        color: #fff;
+        padding: 6px 12px;
+        border-radius: 4px;
+        font-size: 12px;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      /* Features Grid */
+      .features-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        margin-bottom: 24px;
+      }
+
+      .feature-item {
+        background: #f8f8f8;
+        border: 1px solid #e5e5e5;
+        border-radius: 8px;
+        padding: 16px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .feature-icon {
+        width: 24px;
+        height: 24px;
+        color: #1a1a1a;
+      }
+
+      .feature-text {
+        font-weight: 600;
+        font-size: 14px;
+      }
+
+      /* Size Chart Link */
+      .size-chart-link {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: #1a1a1a;
+        text-decoration: underline;
+        font-size: 14px;
+        margin-bottom: 24px;
+        cursor: pointer;
+      }
+
+      /* Product Options */
+      .product-options {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-bottom: 24px;
+      }
+
+      .option-card {
+        border: 2px solid #e5e5e5;
+        border-radius: 12px;
+        padding: 20px;
+        cursor: pointer;
+        transition: all 0.2s;
+        position: relative;
+        background: #fff;
+      }
+
+      .option-card:hover {
+        border-color: #d4ff00;
+      }
+
+      .option-card.selected {
+        border-color: #d4ff00;
+        background: #f8ffe6;
+      }
+
+      .option-card.highlighted {
+        background: #d4ff00;
+        border-color: #d4ff00;
+      }
+
+      .option-badge {
+        position: absolute;
+        top: -10px;
+        right: 20px;
+        background: #1a1a1a;
+        color: #fff;
+        padding: 4px 12px;
+        border-radius: 4px;
+        font-size: 11px;
+        font-weight: 700;
+      }
+
+      .option-badge.popular {
+        background: #1a1a1a;
+        color: #d4ff00;
+      }
+
+      .option-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 8px;
+      }
+
+      .option-title {
+        font-weight: 800;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .option-subtitle {
+        font-size: 13px;
+        color: #666;
+      }
+
+      .option-reviews {
+        background: #1a1a1a;
+        color: #d4ff00;
+        padding: 4px 10px;
+        border-radius: 20px;
+        font-size: 11px;
+        font-weight: 600;
+      }
+
+      .option-price {
+        text-align: right;
+      }
+
+      .option-current {
+        font-size: 24px;
+        font-weight: 900;
+      }
+
+      .option-original {
+        font-size: 14px;
+        color: #999;
+        text-decoration: line-through;
+      }
+
+      .option-selects {
+        display: flex;
+        gap: 12px;
+        margin-top: 12px;
+      }
+
+      .option-select {
+        padding: 10px 16px;
+        border: 1px solid #e5e5e5;
+        border-radius: 6px;
+        font-size: 14px;
+        background: #fff;
+        cursor: pointer;
+      }
+
+      .addon-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-top: 12px;
+        padding: 12px;
+        background: rgba(255, 255, 255, 0.5);
+        border-radius: 8px;
+      }
+
+      .addon-image {
+        width: 50px;
+        height: 50px;
+        border-radius: 6px;
+        object-fit: cover;
+      }
+
+      .addon-info {
+        flex: 1;
+      }
+
+      .addon-title {
+        font-weight: 600;
+        font-size: 14px;
+      }
+
+      .addon-price {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+      }
+
+      .addon-current {
+        font-weight: 700;
+      }
+
+      .addon-original {
+        color: #999;
+        text-decoration: line-through;
+        font-size: 13px;
+      }
+
+      /* Add to Cart Button */
+      .add-to-cart {
+        width: 100%;
+        background: #1a1a1a;
+        color: #fff;
+        border: none;
+        padding: 18px 32px;
+        font-size: 18px;
+        font-weight: 800;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.2s;
+        margin-bottom: 16px;
+      }
+
+      .add-to-cart:hover {
+        background: #333;
+      }
+
+      /* Delivery Info */
+      .delivery-info {
+        text-align: center;
+        margin-bottom: 24px;
+      }
+
+      .delivery-text {
+        font-size: 14px;
+        margin-bottom: 16px;
+      }
+
+      .delivery-text strong {
+        font-weight: 700;
+      }
+
+      .delivery-steps {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+      }
+
+      .delivery-step {
+        text-align: center;
+      }
+
+      .delivery-icon {
+        width: 40px;
+        height: 40px;
+        background: #1a1a1a;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 8px;
+        color: #fff;
+      }
+
+      .delivery-day {
+        font-weight: 700;
+        font-size: 13px;
+      }
+
+      .delivery-label {
+        font-size: 12px;
+        color: #666;
+      }
+
+      .payment-icons {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 16px;
+      }
+
+      .payment-icon {
+        width: 40px;
+        height: 26px;
+        background: #f0f0f0;
+        border-radius: 4px;
+      }
+
+      /* Content Sections */
+      .section {
+        padding: 80px 40px;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .section-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+      }
+
+      .section-grid.reverse {
+        direction: rtl;
+      }
+
+      .section-grid.reverse > * {
+        direction: ltr;
+      }
+
+      .section-image {
+        width: 100%;
+        border-radius: 12px;
+      }
+
+      .section-content h2 {
+        font-size: 36px;
+        font-weight: 900;
+        margin-bottom: 24px;
+        line-height: 1.2;
+      }
+
+      .section-content p {
+        font-size: 16px;
+        color: #444;
+        margin-bottom: 16px;
+        line-height: 1.7;
+      }
+
+      .benefit-list {
+        list-style: none;
+      }
+
+      .benefit-list li {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 12px;
+        font-size: 15px;
+        font-weight: 500;
+      }
+
+      .benefit-list .icon {
+        font-size: 18px;
+      }
+
+      .benefit-list.negative .icon {
+        color: #e53935;
+      }
+
+      .benefit-list.positive .icon {
+        color: #4caf50;
+      }
+
+      /* Full Width Banner */
+      .full-banner {
+        position: relative;
+        width: 100%;
+        height: 600px;
+        overflow: hidden;
+      }
+
+      .full-banner img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .full-banner-content {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        color: #fff;
+      }
+
+      .full-banner h2 {
+        font-size: 48px;
+        font-weight: 900;
+        margin-bottom: 16px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+      }
+
+      .full-banner p {
+        font-size: 18px;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+      }
+
+      /* FAQ Section */
+      .faq-section {
+        padding: 80px 40px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .faq-section h2 {
+        text-align: center;
+        font-size: 36px;
+        font-weight: 900;
+        margin-bottom: 48px;
+      }
+
+      .faq-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: start;
+      }
+
+      .faq-list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .faq-item {
+        background: #d4ff00;
+        border-radius: 12px;
+        overflow: hidden;
+      }
+
+      .faq-question {
+        padding: 20px 24px;
+        font-weight: 700;
+        font-size: 15px;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .faq-question .icon {
+        font-size: 12px;
+      }
+
+      .faq-answer {
+        padding: 0 24px 20px;
+        font-size: 14px;
+        color: #333;
+        display: none;
+      }
+
+      .faq-item.open .faq-answer {
+        display: block;
+      }
+
+      .faq-image {
+        width: 100%;
+        border-radius: 12px;
+      }
+
+      /* Testimonials */
+      .testimonials-section {
+        padding: 80px 40px;
+        background: #f8f8f8;
+      }
+
+      .testimonials-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .testimonial-card {
+        background: #fff;
+        border-radius: 16px;
+        padding: 32px;
+        text-align: center;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+      }
+
+      .testimonial-image {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin: 0 auto 16px;
+      }
+
+      .testimonial-quote-icon {
+        width: 40px;
+        height: 40px;
+        background: #1a1a1a;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-size: 20px;
+        margin: -36px auto 16px;
+        position: relative;
+      }
+
+      .testimonial-stars {
+        color: #ffc107;
+        font-size: 16px;
+        margin-bottom: 12px;
+      }
+
+      .testimonial-title {
+        font-weight: 800;
+        font-size: 18px;
+        margin-bottom: 12px;
+      }
+
+      .testimonial-text {
+        font-size: 14px;
+        color: #666;
+        line-height: 1.6;
+        margin-bottom: 16px;
+      }
+
+      .testimonial-author {
+        font-weight: 600;
+        font-size: 14px;
+      }
+
+      .testimonial-role {
+        font-size: 13px;
+        color: #999;
+        font-style: italic;
+      }
+
+      /* Footer */
+      .footer {
+        background: #1a1a1a;
+        color: #fff;
+        padding: 60px 40px 30px;
+      }
+
+      .footer-content {
+        max-width: 1400px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 40px;
+      }
+
+      .footer-logo {
+        font-size: 24px;
+        font-weight: 900;
+        margin-bottom: 16px;
+      }
+
+      .footer-logo span {
+        color: #d4ff00;
+      }
+
+      .footer h4 {
+        font-size: 14px;
+        font-weight: 700;
+        margin-bottom: 16px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      .footer-links {
+        list-style: none;
+      }
+
+      .footer-links li {
+        margin-bottom: 10px;
+      }
+
+      .footer-links a {
+        color: #999;
+        text-decoration: none;
+        font-size: 14px;
+        transition: color 0.2s;
+      }
+
+      .footer-links a:hover {
+        color: #d4ff00;
+      }
+
+      .footer-bottom {
+        max-width: 1400px;
+        margin: 40px auto 0;
+        padding-top: 20px;
+        border-top: 1px solid #333;
+        text-align: center;
+        font-size: 13px;
+        color: #666;
+      }
+
+      /* Mobile Responsive */
+      @media (max-width: 1024px) {
+        .hero {
+          grid-template-columns: 1fr;
+          padding: 20px;
+        }
+
+        .section-grid {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+
+        .section-grid.reverse {
+          direction: ltr;
+        }
+
+        .faq-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .testimonials-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .footer-content {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 768px) {
+        .header {
+          padding: 12px 20px;
+          flex-wrap: wrap;
+        }
+
+        .nav-left {
+          display: none;
+        }
+
+        .hero-title {
+          font-size: 28px;
+        }
+
+        .section {
+          padding: 40px 20px;
+        }
+
+        .section-content h2 {
+          font-size: 28px;
+        }
+
+        .full-banner {
+          height: 400px;
+        }
+
+        .full-banner h2 {
+          font-size: 32px;
+        }
+
+        .features-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .delivery-steps {
+          flex-direction: column;
+          gap: 20px;
+        }
+
+        .footer-content {
+          grid-template-columns: 1fr;
+        }
+
+        .mobile-menu-btn {
+          display: block;
+        }
+      }
+
+      /* Scroll to top button */
+      .scroll-top {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        width: 50px;
+        height: 50px;
+        background: #d4ff00;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        transition: transform 0.2s;
+        z-index: 999;
+      }
+
+      .scroll-top:hover {
+        transform: translateY(-3px);
+      }
+
+      .scroll-top svg {
+        width: 24px;
+        height: 24px;
+      }
+
+      /* Mobile Menu */
+      .mobile-menu-btn {
+        display: none;
+        background: none;
+        border: none;
+        color: #fff;
+        font-size: 24px;
+        cursor: pointer;
+      }
+
+      @media (max-width: 768px) {
+        .mobile-menu-btn {
+          display: block;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">THE ORIGINAL - BLACK FRIDAY DISCOUNT</div>
+
+    <!-- Header -->
+    <header class="header">
+      <nav class="nav-left">
+        <a href="#" class="nav-link">HOME</a>
+        <a href="#" class="nav-link buy-now">BUY NOW</a>
+        <a href="#" class="nav-link">CONTACT</a>
+        <a href="#" class="nav-link">TRACK YOUR ORDER</a>
+      </nav>
+
+      <a href="#" class="logo">WAIST<span>MAFIA</span>®</a>
+
+      <div class="nav-right">
+        <button class="mobile-menu-btn">☰</button>
+        <span class="nav-icon">🔍</span>
+        <span class="nav-icon">👤</span>
+        <span class="nav-icon">🛒</span>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-gallery">
+        <img
+          src="images/waist14.png"
+          alt="360° Waist Wrap"
+          class="hero-main-image"
+          id="mainImage"
+        />
+        <div class="hero-thumbnails">
+          <img
+            src="images/waist14.png"
+            alt="Thumbnail 1"
+            class="hero-thumbnail active"
+            onclick="changeImage(this, 'images/waist14.png')"
+          />
+          <img
+            src="images/waist16.png"
+            alt="Thumbnail 2"
+            class="hero-thumbnail"
+            onclick="changeImage(this, 'images/waist16.png')"
+          />
+          <img
+            src="images/waist17.png"
+            alt="Thumbnail 3"
+            class="hero-thumbnail"
+            onclick="changeImage(this, 'images/waist17.png')"
+          />
+          <img
+            src="images/waist10.png"
+            alt="Thumbnail 4"
+            class="hero-thumbnail"
+            onclick="changeImage(this, 'images/waist10.png')"
+          />
+          <img
+            src="images/waist11.png"
+            alt="Thumbnail 5"
+            class="hero-thumbnail"
+            onclick="changeImage(this, 'images/waist11.png')"
+          />
+        </div>
+      </div>
+
+      <div class="hero-content">
+        <h1 class="hero-title">360° WAIST WRAP</h1>
+
+        <div class="hero-rating">
+          <span class="stars">★★★★★</span>
+          <span class="review-count">14,736 Reviews</span>
+        </div>
+
+        <p class="hero-quote">
+          "Snatched me so good, people asked if I had something done." —
+          Verified Customer
+        </p>
+
+        <div class="hero-price">
+          <span class="current-price">$19.00</span>
+          <span class="original-price">$39.00</span>
+          <span class="today-badge">📅 TODAY ONLY</span>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-item">
+            <svg
+              class="feature-icon"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M5 13l4 4L19 7"
+              ></path>
+            </svg>
+            <span class="feature-text">Super Stay Technology™</span>
+          </div>
+          <div class="feature-item">
+            <svg
+              class="feature-icon"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M5 13l4 4L19 7"
+              ></path>
+            </svg>
+            <span class="feature-text">Cellulite Smoothing</span>
+          </div>
+          <div class="feature-item">
+            <svg
+              class="feature-icon"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M5 13l4 4L19 7"
+              ></path>
+            </svg>
+            <span class="feature-text">Tummy-Tuck Effect</span>
+          </div>
+          <div class="feature-item">
+            <svg
+              class="feature-icon"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M5 13l4 4L19 7"
+              ></path>
+            </svg>
+            <span class="feature-text">Booty-Lifting</span>
+          </div>
+        </div>
+
+        <a href="#" class="size-chart-link"> 📏 Size Chart </a>
+
+        <div class="product-options">
+          <!-- Option 1: Buy 1 Get 1 Free -->
+          <div class="option-card selected" onclick="selectOption(this, 19)">
+            <span class="option-badge">24 HOURS ONLY!</span>
+            <div class="option-header">
+              <div>
+                <div class="option-title">
+                  <input type="radio" name="product-option" checked />
+                  Buy 1, Get 1 FREE!
+                  <span class="option-reviews"
+                    >Over 14,000+ 5 Star Reviews</span
+                  >
+                </div>
+                <div class="option-selects">
+                  <select class="option-select">
+                    <option>Small</option>
+                    <option>Medium</option>
+                    <option>Large</option>
+                    <option>X-Large</option>
+                  </select>
+                  <select class="option-select">
+                    <option>Black</option>
+                    <option>Nude</option>
+                  </select>
+                </div>
+              </div>
+              <div class="option-price">
+                <div class="option-current">$19.00</div>
+                <div class="option-original">$39.00</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Option 2: 3 Wraps Bundle -->
+          <div class="option-card highlighted" onclick="selectOption(this, 29)">
+            <span class="option-badge">BUNDLE DEAL</span>
+            <div class="option-header">
+              <div>
+                <div class="option-title">
+                  <input type="radio" name="product-option" />
+                  3 Wraps
+                  <span class="option-subtitle">SAVE $22</span>
+                </div>
+              </div>
+              <div class="option-price">
+                <div class="option-current">$29.00</div>
+                <div class="option-original">$51.00</div>
+              </div>
+            </div>
+            <div class="addon-item">
+              <img
+                src="images/waist13.png"
+                alt="Cellulite Cream"
+                class="addon-image"
+              />
+              <div class="addon-info">
+                <div class="addon-title">+ Add at 50% discount</div>
+                <div class="addon-price">
+                  <span class="addon-current">$30.95</span>
+                  <span class="addon-original">$61.00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Option 3: 5 Wraps Bundle -->
+          <div class="option-card highlighted" onclick="selectOption(this, 59)">
+            <span class="option-badge popular">Most Popular ✨</span>
+            <div class="option-header">
+              <div>
+                <div class="option-title">
+                  <input type="radio" name="product-option" />
+                  5 Wraps
+                  <span class="option-subtitle"
+                    >LIMITED TIME - Our Full Bundle Discount</span
+                  >
+                </div>
+              </div>
+              <div class="option-price">
+                <div class="option-current">$59.00</div>
+                <div class="option-original">$95.00</div>
+              </div>
+            </div>
+            <div class="addon-item">
+              <img
+                src="images/waist13.png"
+                alt="Cellulite Cream"
+                class="addon-image"
+              />
+              <div class="addon-info">
+                <div class="addon-title">+ FREE Cellulite Eraser Cream</div>
+                <div class="addon-price">
+                  <span class="addon-original">$61.00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="add-to-cart" id="addToCartBtn">
+          $19.00 ADD TO CART
+        </button>
+
+        <div class="delivery-info">
+          <p class="delivery-text">
+            Order within the next hour to get it by
+            <strong>Friday, January 2</strong>
+          </p>
+          <div class="delivery-steps">
+            <div class="delivery-step">
+              <div class="delivery-icon">🛒</div>
+              <div class="delivery-day">DAY 1</div>
+              <div class="delivery-label">Ordered</div>
+            </div>
+            <div class="delivery-step">
+              <div class="delivery-icon">📦</div>
+              <div class="delivery-day">DAY 2</div>
+              <div class="delivery-label">Order Ready</div>
+            </div>
+            <div class="delivery-step">
+              <div class="delivery-icon">🎁</div>
+              <div class="delivery-day">DAY 4</div>
+              <div class="delivery-label">Delivered</div>
+            </div>
+          </div>
+          <div class="payment-icons">
+            <div
+              class="payment-icon"
+              style="
+                background: #1a1f71;
+                color: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 10px;
+                font-weight: bold;
+              "
+            >
+              VISA
+            </div>
+            <div
+              class="payment-icon"
+              style="
+                background: #000;
+                color: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 8px;
+              "
+            >
+              Apple Pay
+            </div>
+            <div
+              class="payment-icon"
+              style="
+                background: #ff5f00;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              MC
+            </div>
+            <div
+              class="payment-icon"
+              style="
+                background: #5a31f4;
+                color: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 8px;
+              "
+            >
+              Shop
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Proof Section 1 -->
+    <section class="section">
+      <div class="section-grid">
+        <img
+          src="images/waist26.png"
+          alt="Customer wearing waist wrap"
+          class="section-image"
+        />
+        <div class="section-content">
+          <h2>Why Women Are Replacing Waist Trainers With This</h2>
+          <ul class="benefit-list negative">
+            <li>
+              <span class="icon">🚫</span> No more "I can't breathe!" moments
+            </li>
+            <li>
+              <span class="icon">🚫</span> No skin irritation, itching, or
+              allergic breakouts
+            </li>
+            <li>
+              <span class="icon">🚫</span> No crushed ribs or painful
+              compression
+            </li>
+            <li>
+              <span class="icon">🚫</span> No wasted money on sizing mistakes
+            </li>
+            <li>
+              <span class="icon">🚫</span> No false promises of permanent
+              results from a torture device
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Proof Section 2 -->
+    <section class="section">
+      <div class="section-grid reverse">
+        <img
+          src="images/waist27.png"
+          alt="Customer results"
+          class="section-image"
+        />
+        <div class="section-content">
+          <h2>The Results You Want, Comfort Included.</h2>
+          <ul class="benefit-list positive">
+            <li>
+              <span class="icon">✅</span> Comfortable all-day wear — no more "I
+              can't breathe" moments.
+            </li>
+            <li>
+              <span class="icon">✅</span> Soft, skin-friendly fabric — no
+              irritation, itching, or breakouts.
+            </li>
+            <li>
+              <span class="icon">✅</span> Flexible & boneless — no crushed ribs
+              or painful compression.
+            </li>
+            <li>
+              <span class="icon">✅</span> One-size-fits-all — no wasted money
+              on wrong sizing.
+            </li>
+            <li>
+              <span class="icon">✅</span> Real results you can see — no fake
+              "permanent" promises.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Proof Section 3 -->
+    <section class="section">
+      <div class="section-grid">
+        <img
+          src="images/waist28.png"
+          alt="Customer wearing waist wrap"
+          class="section-image"
+        />
+        <div class="section-content">
+          <h2>There Was Nothing Like This On The Market...</h2>
+          <p>
+            You've seen the ads. You've heard the hype. But here's what real
+            women are saying <em>after</em> trying those popular waist trainers:
+          </p>
+          <p>
+            Traditional waist trainers are marketed as "fitness tools" — but
+            they act more like punishment. Most are made from
+            <strong>cheap latex or neoprene</strong>, trap heat and moisture,
+            and apply <strong>excessive pressure</strong> that crushes your
+            organs, restricts airflow, and weakens your core. You're left with
+            discomfort, indigestion, irritation — and no long-term results.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Proof Section 4 -->
+    <section class="section">
+      <div class="section-grid reverse">
+        <img
+          src="images/waist29.png"
+          alt="Seamless results"
+          class="section-image"
+        />
+        <div class="section-content">
+          <h2>All The Sculpting, None Of The Struggle.</h2>
+          <p>
+            We didn't design this wrap for Photoshop. We made it for postpartum
+            moms, gym girls, bloated days, soft tummies, and strong curves. The
+            women who wear WaistMafia come in every shape and size and we
+            celebrate <em>all</em> of them.
+          </p>
+          <ul class="benefit-list positive">
+            <li>
+              <span class="icon">💝</span> It works under clothes or over sets.
+            </li>
+            <li>
+              <span class="icon">💝</span> It gives you the hourglass without
+              the hell.
+            </li>
+            <li>
+              <span class="icon">💝</span> It fits how your body moves — not the
+              other way around.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Width Banner -->
+    <div class="full-banner">
+      <img
+        src="images/waist30.jpg"
+        alt="Made in America"
+        style="filter: brightness(0.7)"
+      />
+      <div class="full-banner-content">
+        <h2>THE ORIGINAL & MADE IN AMERICA</h2>
+        <p>
+          The first. The original. The only 360 Waist Wrap you'll find is right
+          here at WaistMafia.com
+        </p>
+      </div>
+    </div>
+
+    <!-- One Size Fits All Section -->
+    <section class="section" style="text-align: center">
+      <h2 style="font-size: 42px; font-weight: 900; margin-bottom: 16px">
+        ONE SIZE FITS ALL
+      </h2>
+      <p
+        style="
+          font-size: 18px;
+          color: #666;
+          max-width: 800px;
+          margin: 0 auto 40px;
+        "
+      >
+        From XS to 5XL, our wrap adjusts to <em>your</em> body. No confusing
+        size charts. No return headaches. Just wrap and go.
+      </p>
+    </section>
+
+    <!-- Postpartum Section -->
+    <section class="section">
+      <div class="section-grid">
+        <img
+          src="images/waist35.jpg"
+          alt="Postpartum support"
+          class="section-image"
+        />
+        <div class="section-content">
+          <h2>The Postpartum Wrap You'll Actually Love</h2>
+          <p>
+            <strong
+              >Support that grows with you — and has your back when it's time to
+              bounce back.</strong
+            >
+          </p>
+          <p>
+            Let's be real: your body does <em>a lot</em> during and after
+            pregnancy. The last thing you need is a waist trainer that squeezes,
+            restricts, or risks your recovery.
+          </p>
+          <p>
+            That's why the <strong>WaistMafia™ Wrap</strong> is a favorite among
+            new and expecting moms.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Every Woman Section -->
+    <section class="section">
+      <div class="section-grid reverse">
+        <img src="images/waist37.jpg" alt="Every woman" class="section-image" />
+        <div class="section-content">
+          <h2>Support for Every Woman, Every Chapter.</h2>
+          <p>
+            No matter your age or stage of life, this waist wrap is designed to
+            move with you — not against you. Crafted from flexible, breathable
+            fabric, it shapes and supports your core without the discomfort of
+            old-school shapewear. Whether you're crushing a workout, running
+            errands, or simply want a smooth, confident silhouette under
+            everyday clothes, this wrap adjusts to your body and your lifestyle.
+          </p>
+          <p>
+            It's not just for fitness influencers or young gym-goers — it's for
+            every woman who wants to feel snatched, supported, and unstoppable.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+      <h2>FREQUENTLY ASKED</h2>
+      <div class="faq-grid">
+        <div class="faq-list">
+          <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">
+              <span>✨ 1. Will it actually fit me? I've got curves.</span>
+              <span class="icon">▼</span>
+            </div>
+            <div class="faq-answer">
+              Yes! Our wrap is designed with a one-size-fits-all approach that
+              accommodates XS to 5XL. The stretchy, flexible material adjusts to
+              your unique curves without restriction.
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">
+              <span>👗 2. Can I wear it under clothes without it showing?</span>
+              <span class="icon">▼</span>
+            </div>
+            <div class="faq-answer">
+              Absolutely! The seamless design sits flush against your skin,
+              making it virtually invisible under any outfit — dresses, jeans,
+              gym clothes, you name it.
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">
+              <span
+                >🏃‍♀️ 3. Is it uncomfortable like traditional waist
+                trainers?</span
+              >
+              <span class="icon">▼</span>
+            </div>
+            <div class="faq-answer">
+              Not at all! Unlike rigid waist trainers, our wrap is made from
+              soft, breathable fabric that moves with your body. No bones, no
+              restriction, no "I can't breathe" moments.
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">
+              <span
+                >🤰 4. Is this safe to wear postpartum or during
+                pregnancy?</span
+              >
+              <span class="icon">▼</span>
+            </div>
+            <div class="faq-answer">
+              Our wrap is gentle enough for postpartum recovery and provides
+              comfortable support. However, we always recommend consulting with
+              your doctor before wearing any compression garment during
+              pregnancy.
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">
+              <span>🎀 5. How do I put it on? Is it complicated?</span>
+              <span class="icon">▼</span>
+            </div>
+            <div class="faq-answer">
+              Super simple! Just wrap it around your waist and secure with the
+              velcro closure. Adjust to your preferred tightness and you're good
+              to go. Takes less than 30 seconds!
+            </div>
+          </div>
+        </div>
+        <img src="images/waist42.jpg" alt="Customer FAQ" class="faq-image" />
+      </div>
+    </section>
+
+    <!-- Made to Move Banner -->
+    <div class="full-banner">
+      <img
+        src="images/waist43.jpg"
+        alt="Made to move"
+        style="filter: brightness(0.7)"
+      />
+      <div class="full-banner-content">
+        <h2>MADE TO MOVE WITH YOU.</h2>
+        <p>Snatched, not Suffocated. Big difference.</p>
+      </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <img
+            src="images/waist44.jpg"
+            alt="Audrey W."
+            class="testimonial-image"
+          />
+          <div class="testimonial-quote-icon">"</div>
+          <div class="testimonial-stars">★★★★★</div>
+          <h3 class="testimonial-title">"The results are insane."</h3>
+          <p class="testimonial-text">
+            I never thought a wrap could make such a difference until I tried
+            this. Within days, I noticed my waist looking more defined, and it's
+            so comfortable that I forget I'm even wearing it. It doesn't roll,
+            doesn't pinch, and gives me that smooth, snatched look instantly.
+            This is my new go-to every single day.
+          </p>
+          <p class="testimonial-author">Audrey W.</p>
+          <p class="testimonial-role">- Fitness Coach</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img
+            src="images/waist45.jpg"
+            alt="Nia F."
+            class="testimonial-image"
+          />
+          <div class="testimonial-quote-icon">"</div>
+          <div class="testimonial-stars">★★★★★</div>
+          <h3 class="testimonial-title">"I dont know what took me so long"</h3>
+          <p class="testimonial-text">
+            "With other trainers, I'd last 30 minutes max before unhooking them
+            in the bathroom. This wrap stayed put through work, errands, and
+            dinner and I felt amazing the whole time."
+          </p>
+          <p class="testimonial-author">— Nia F.</p>
+          <p class="testimonial-role">On-the-Go Entrepreneur</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img
+            src="images/waist46.jpg"
+            alt="Brielle S."
+            class="testimonial-image"
+          />
+          <div class="testimonial-quote-icon">"</div>
+          <div class="testimonial-stars">★★★★★</div>
+          <h3 class="testimonial-title">"THE ONLY WRAP I CAN WORKOUT IN!"</h3>
+          <p class="testimonial-text">
+            "I'm a mom of two and I don't have time for anything uncomfortable.
+            Every wrap I've tried before felt like I was trapped and couldn't
+            move. This one is different. I can lift, stretch, and even do cardio
+            without feeling like I'm wearing anything heavy. It stays put and
+            gives me support without digging in. It just works."
+          </p>
+          <p class="testimonial-author">— Brielle S.</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img
+            src="images/waist47.png"
+            alt="Jessica R."
+            class="testimonial-image"
+          />
+          <div class="testimonial-quote-icon">"</div>
+          <div class="testimonial-stars">★★★★★</div>
+          <h3 class="testimonial-title">"No more bloat panic."</h3>
+          <p class="testimonial-text">
+            "With my old waist trainer, I'd have to take it off if I even looked
+            at food. Now I can wear my WaistMafia wrap through meals, workouts,
+            errands everything. It gives me shape without squeezing the life out
+            of me. Total game changer."
+          </p>
+          <p class="testimonial-author">— Jessica R.</p>
+          <p class="testimonial-role">Postpartum Mom</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img
+            src="images/waist48.jpg"
+            alt="Amanda L."
+            class="testimonial-image"
+          />
+          <div class="testimonial-quote-icon">"</div>
+          <div class="testimonial-stars">★★★★★</div>
+          <h3 class="testimonial-title">
+            "I can breathe. I can eat. I can MOVE."
+          </h3>
+          <p class="testimonial-text">
+            "I used to have to take breaks just to survive my old trainer. This
+            wrap? I wear it to brunch and the gym. It snatches my waist without
+            crushing my lungs or stomach. I finally feel in control again."
+          </p>
+          <p class="testimonial-author">— Amanda L.</p>
+          <p class="testimonial-role">Busy Professional</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img
+            src="images/waist49.jpg"
+            alt="Tasha M."
+            class="testimonial-image"
+          />
+          <div class="testimonial-quote-icon">"</div>
+          <div class="testimonial-stars">★★★★★</div>
+          <h3 class="testimonial-title">
+            "I take it with me literally everywhere I go..."
+          </h3>
+          <p class="testimonial-text">
+            "I've tried every corset, belt, and trainer out there and they all
+            left me sore, sweaty, or literally gasping for air. I wore my waist
+            mafia wrap on my cruise almost the entire time without a single
+            itch, scratch or adjustment. Perfect fit everytime."
+          </p>
+          <p class="testimonial-author">— Tasha M.</p>
+          <p class="testimonial-role">Curve Model</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Risk Free Trial Section -->
+    <section class="section">
+      <div class="section-grid">
+        <img
+          src="images/waist50.jpg"
+          alt="30 Day Risk Free Trial"
+          class="section-image"
+        />
+        <div class="section-content">
+          <h2>Your Waist, Your Rules. 30-Day Risk-Free Trial.</h2>
+          <p>
+            We're so confident you'll love the way our wrap transforms your
+            shape and boosts your confidence that we're giving you 30 days to
+            prove it to yourself. Wear it daily, move in it, live in it — if you
+            don't feel snatched, supported, and obsessed, simply send it back
+            for a full refund. No risk, no stress, just results.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <div class="full-banner">
+      <img
+        src="images/waist51.jpg"
+        alt="Made for you"
+        style="filter: brightness(0.7)"
+      />
+      <div class="full-banner-content">
+        <h2>Made For You + Us, By Me.</h2>
+        <p>A love letter to all my ladies trying to feel their best.</p>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div>
+          <div class="footer-logo">WAIST<span>MAFIA</span>®</div>
+          <p style="color: #999; font-size: 14px">
+            The Original 360° Waist Wrap
+          </p>
+        </div>
+        <div>
+          <h4>Shop</h4>
+          <ul class="footer-links">
+            <li><a href="#">360° Waist Wrap</a></li>
+            <li><a href="#">Cellulite Cream</a></li>
+            <li><a href="#">Bundle Deals</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <ul class="footer-links">
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Track Your Order</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2024 WaistMafia. All rights reserved.</div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <div
+      class="scroll-top"
+      onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+    >
+      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M5 10l7-7m0 0l7 7m-7-7v18"
+        ></path>
+      </svg>
+    </div>
+
+    <script>
+      // Image Gallery
+      function changeImage(thumbnail, imageSrc) {
+        document.getElementById("mainImage").src = imageSrc;
+        document
+          .querySelectorAll(".hero-thumbnail")
+          .forEach((t) => t.classList.remove("active"));
+        thumbnail.classList.add("active");
+      }
+
+      // Product Options
+      let selectedPrice = 19;
+
+      function selectOption(card, price) {
+        document.querySelectorAll(".option-card").forEach((c) => {
+          c.classList.remove("selected");
+          c.querySelector('input[type="radio"]').checked = false;
+        });
+        card.classList.add("selected");
+        card.querySelector('input[type="radio"]').checked = true;
+        selectedPrice = price;
+        document.getElementById("addToCartBtn").textContent =
+          `$${price}.00 ADD TO CART`;
+      }
+
+      // FAQ Toggle
+      function toggleFaq(item) {
+        item.classList.toggle("open");
+      }
+
+      // Smooth scroll for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({ behavior: "smooth" });
+          }
+        });
+      });
+
+      // Add to cart functionality (placeholder)
+      document
+        .getElementById("addToCartBtn")
+        .addEventListener("click", function () {
+          alert("Added to cart! Price: $" + selectedPrice + ".00");
+        });
+    </script>
+  </body>
+</html>
